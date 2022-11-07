@@ -1,4 +1,4 @@
-_OJS at OregonDigital.org_ is the publishing platform provided by Oregon State University and University of Oregon for open access journal affiliated with the two institutions using Open Journal Systems (OJS) software. 
+_OJS at OregonDigital.org_ is the publishing platform provided by Oregon State University and University of Oregon for open access journals affiliated with the two institutions, using Open Journal Systems (OJS) software. 
 
 ## Migration Project
 
