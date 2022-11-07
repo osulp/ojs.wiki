@@ -5,6 +5,7 @@ _OJS at OregonDigital.org_ is the publishing platform provided by Oregon State U
 The site is being migrated from OJS version 2.4.8 to version 3.3.0. 
 
 [Project Board](https://github.com/orgs/osulp/projects/6/)
+
 [Guides for Project Staff](https://github.com/osulp/ojs/wiki/Guides-for-Project-Staff)
 
 ## Hosted Journals
