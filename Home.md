@@ -8,6 +8,8 @@ The site is being migrated from OJS version 2.4.8 to version 3.3.0.
 
 [Guides for Project Staff](https://github.com/osulp/ojs/wiki/Guides-for-Project-Staff)
 
+[OJS@OregonDigital.org Basics](https://github.com/osulp/ojs/wiki/OJS@OregonDigital.org-Basics) includes access information and terminology for project staff getting oriented to working with OJS.
+
 ## Hosted Journals
 
 The following journals are currently hosted at http://journals.oregondigital.org:
