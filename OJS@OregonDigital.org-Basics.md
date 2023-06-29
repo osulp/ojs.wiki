@@ -9,7 +9,7 @@
 1. Prior to launch, the OJS 3 journals require a login. Coordinate with OJS admins (Cara/OSU & Franny/UO) for credentials.
 1. Contact Cara for access to the tracking spreadsheet for migration and review.
 
-# Terminology and hierarchy for OJS journal contents: 
+# Terminology and hierarchy for OJS journal contents
 
 - Journals each have their own site in OJS, and the site contains static content such as About pages, an archive of issues, and sometimes other website features.
     - Example: [OLA Quarterly](https://journals3.oregondigital.org/olaq)
