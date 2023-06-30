@@ -10,7 +10,7 @@ View each journal issue listed in the spreadsheet from the dashboard, on the lef
 
 1. On the Issue Data tab, review the metadata compared with the visible information on the OJS 2 version, and make sure that the displayed issue identification fields are selected (Volume, Number, Year, Title).
 1. If there is a Cover Image in OJS 2, make sure it's showing on the Issue Data tab with at least minimal Alt Text.
-1. If an Issue Galley File is included in OJS 2, make sure it's showing on the Issue Galleys tab.
+1. If an Issue Galley File is included in OJS 2, make sure it's showing on the Issue Galleys tab. (If you discover an issue galley not listed in the spreadsheet, please add a row for it and record the OJS 3 URL.)
 
 <img width="500" alt="image" src="https://github.com/osulp/ojs/assets/17655103/bab913aa-1443-461c-808d-84fec0a318db">
 
