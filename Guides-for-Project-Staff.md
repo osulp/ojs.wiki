@@ -35,6 +35,7 @@ From the dashboard, use the issue `table of contents >> arrow drop down >> Submi
     1. _NOTE: We are not adding Supplementary Files at this time; they are included in the spreadsheet (filled in with grey highlighting) but should be skipped for now._
 1. Schedule the article for publication & publish.
     1. It should have the original publication date, not the current date.
+    1. If you get an alert about a missing DOI it's probably okay to ignore; not all items have a DOI. _We are not assigning any new DOIs at this time._
 
 <img width="500" alt="image" src="https://github.com/osulp/ojs/assets/17655103/1c95986d-0920-4844-92ba-ecf31ef2bbff">
 
