@@ -39,7 +39,7 @@ From the dashboard, use the issue `table of contents >> arrow drop down >> Submi
 
 <img width="500" alt="image" src="https://github.com/osulp/ojs/assets/17655103/1c95986d-0920-4844-92ba-ecf31ef2bbff">
 
-# Quality Assurance Guide
+# Quality Assurance Guide (Pre-Launch)
 
 ## QA the publicly visible submission page
 
