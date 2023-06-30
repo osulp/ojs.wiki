@@ -1,6 +1,6 @@
 For background information, see [OJS@OregonDigital.org Basics](https://github.com/osulp/ojs/wiki/OJS@OregonDigital.org-Basics).
 
-# Migration steps
+# Migration Guide
 
 Issues, including section structure and article metadata, have been imported to OJS 3. You'll find the OJS 3 URLs for issues and articles already entered into the tracking spreadsheet.
 
@@ -38,7 +38,7 @@ From the dashboard, use the issue `table of contents >> arrow drop down >> Submi
 
 <img width="500" alt="image" src="https://github.com/osulp/ojs/assets/17655103/1c95986d-0920-4844-92ba-ecf31ef2bbff">
 
-# Quality Assurance steps
+# Quality Assurance Guide
 
 ## QA the publicly visible submission page
 
