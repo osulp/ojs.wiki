@@ -38,6 +38,7 @@ From the dashboard, use the issue `table of contents >> arrow drop down >> Submi
 
 <img width="500" alt="image" src="https://github.com/osulp/ojs/assets/17655103/1c95986d-0920-4844-92ba-ecf31ef2bbff">
 
+# Quality Assurance steps
 
 ## QA the publicly visible submission page
 
@@ -58,7 +59,7 @@ From the dashboard submission page, after completing the previous stage, you can
 1. If there are any issues that you can't fix in the dashboard, describe them in the `Problems noted` column (red).
 
 
-# QA the publicly visible issue page
+## QA the publicly visible issue page
 
 After all submissions have been QA'd, check the publicly visible issue page in OJS 3. 
 
